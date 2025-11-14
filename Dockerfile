@@ -1,0 +1,13 @@
+FROM node
+
+WORKDIR src/
+
+copy package*.json .
+RUN  npm install
+
+COPY . .
+
+
+EXPOSE 4000
+
+CMD node index.js
